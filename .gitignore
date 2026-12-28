@@ -1,0 +1,25 @@
+# Keep only files needed to restore and rebuild the project.
+# Generated Vivado/Vitis/sim outputs, logs, and workspaces are ignored.
+
+# Ignore everything by default, then un-ignore the restore set.
+*
+!*/
+
+# Repository metadata and documentation
+!/.gitignore
+!README.md
+!docs/**
+
+# RTL, testbenches, and constraints
+!rtl/**
+!tb/**
+!constraints/**
+
+# Restore / build scripts
+!vivado/**
+!scripts/**
+!sw/**
+
+# Hardware handoff and block-design sources
+!vivado_proj/zynq_crypto_engine.xsa
+!vivado_proj/zynq_crypto_engine.srcs/sources_1/bd/system/**
