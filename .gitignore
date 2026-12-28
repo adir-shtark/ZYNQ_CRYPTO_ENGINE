@@ -3,6 +3,7 @@
 !*/
 
 !/.gitignore
+!README.md
 
 # RTL, testbenches, and constraints
 !rtl/**
